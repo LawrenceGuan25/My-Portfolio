@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawrence C. Guan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:italic,wght@0,400;1,700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Background Elements -->
+    <div class="floating-shapes">
+        <div class="shape shape-blob"></div>
+        <div class="shape shape-circle" style="top: 20%; right: 10%; width: 100px; height: 100px;"></div>
+    </div>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <button class="player-btn" id="playPauseBtn"><i class="fas fa-play"></i></button>
+        <div class="player-info">
+            <h4>Now Playing</h4>
+            <p>wave to earth - love</p>
+        </div>
+        <!-- Replace the src with your actual audio file path -->
+        <audio id="bgMusic" src="assets/love-wave-to-earth.mp3" loop></audio>
+    </div>
+
+    <nav>
+        <div class="logo">My Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li> <!-- Added id to section -->
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li> <!-- New Nav Link -->
+            <li><a href="#certificates">Certificates</a></li> 
+            <li><a href="#stats">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="theme-toggle">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="profile-wrap fade-in">
+            <img src="assets/profile.png" alt="Lawrence C. Guan" class="profile-img" width="180" height="180">
+        </div>
+
+        <div class="hero-content">
+            <h1 class="fade-in">Lawrence C. Guan</h1>
+            <p class="fade-in title-subtitle">BSIT Student | Bataan Peninsula State University Main Campus</p>
+            <p class="fade-in subtitle">Networking & Web Application | Passionate about technology & programming</p>
+            <div class="hero-buttons fade-in">
+                <a href="mailto:lguan24@ispstu.edu.ph" class="btn btn-primary">Get In Touch</a>
+                <button class="btn btn-secondary copy-email" data-email="lguan24@ispstu.edu.ph">📋 Copy Email</button>
+            </div>
+        </div>
+
+        <div class="waves-container">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+            viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax"> <!-- Changed wave colors for "wave to earth" vibe -->
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="var(--wave-light)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="var(--wave-mid)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="var(--wave-dark)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="var(--deep-blue)" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container fade-in">
+            <div class="about-text">
+                <p>Hello! My name is Lawrence Guan, a BSIT student at Bataan Peninsula State University Main Campus. I live in <strong>Mabuco, Hermosa, Bataan</strong>. I'm an energetic person who's always willing to help others whenever I can.</p>
+                <p>I'm passionate about learning new things, especially in technology and programming. I believe that with hard work and teamwork, anything can be achieved. My favorite food is spaghetti, and one of my dreams is to help my family.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Information Card -->
+    <section id="personal-info" class="section info-section">
+        <h2 class="section-title">Personal Information</h2>
+        <div class="info-grid"> <!-- Added fade-in to cards -->
+            <div class="info-card fade-in">
+                <div class="info-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                <div class="info-content">
+                    <h4>Date of Birth</h4>
+                    <p>November 25, 2005</p>
+                </div>
+            </div>
+            <div class="info-card fade-in">
+                <div class="info-icon"><i class="fa-solid fa-flag"></i></div>
+                <div class="info-content">
+                    <h4>Citizenship</h4>
+                    <p>Filipino</p>
+                </div>
+            </div>
+            <div class="info-card fade-in">
+                <div class="info-icon"><i class="fa-solid fa-church"></i></div>
+                <div class="info-content">
+                    <h4>Religion</h4>
+                    <p>Catholic</p>
+                </div>
+            </div>
+            <div class="info-card fade-in">
+                <div class="info-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="info-content">
+                    <h4>Marital Status</h4>
+                    <p>Single</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section hobbies-section">
+        <h2 class="section-title">My Hobbies</h2>
+        <div class="hobbies-grid"> <!-- Added fade-in to cards -->
+            <div class="hobby-card fade-in">
+                <div class="hobby-icon"><i class="fa-solid fa-gamepad"></i></div>
+                <h3>Playing Games</h3>
+                <p>I enjoy gaming in my free time, whether it's competitive or casual games.</p>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-icon"><i class="fa-solid fa-music"></i></div>
+                <h3>Listening to Music</h3>
+                <p>Music helps me focus and relax. I enjoy various genres of music.</p>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-icon"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Reading</h3>
+                <p>I love reading books, articles, and learning from different sources.</p>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-icon"><i class="fa-solid fa-film"></i></div>
+                <h3>Watching Movies & Anime</h3>
+                <p>I enjoy watching movies and anime to relax and get inspired.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section education-section">
+        <h2 class="section-title">My Education Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3>Orani North Elementary School</h3>
+                    <p class="timeline-date">2012 - 2018</p>
+                    <p>Foundation in basic education and fundamental skills.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3>Orani National High School</h3>
+                    <p class="timeline-date">2018 - 2022</p>
+                    <p>Secondary education with focus on science and technology.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3>Gov. Efren B. Pascual Sr. Orani Integrated Central School</h3>
+                    <p class="timeline-date">2022 - 2024</p>
+                    <p>Senior High School with ICT specialization.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3>Currently Pursuing BSIT</h3>
+                    <p class="timeline-date">2024 - Present</p>
+                    <p>Bachelor of Science in Information Technology and Major in Network and Web Application- Building a future in tech!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">Skills & Abilities</h2>
+        <div class="skills-container">
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">💻 Computer Operation</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 90%"></div>
+                </div>
+            </div>
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">🎨 Software Design</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">🔧 Troubleshooting</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%"></div>
+                </div>
+            </div>
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">HTML & CSS</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 95%"></div>
+                </div>
+            </div>
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-item fade-in">
+                <div class="skill-header">
+                    <span class="skill-name">Networking</span>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 75%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <h2 class="section-title fade-in">My Projects</h2>
+        <div class="filter-container fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="HTML">HTML/CSS</button>
+            <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+            <button class="filter-btn" data-filter="Backend">Backend</button>
+        </div>
+        <div class="grid-container">
+            <!-- Project Cards will be dynamically loaded or hardcoded here -->
+            <div class="card fade-in show" data-category="HTML CSS" data-project="0">
+                <h3>Modern Web App</h3>
+                <p>Responsive design with glassmorphism.</p>
+                <button class="view-project-btn" data-project="0">View Details</button>
+            </div>
+            <div class="card fade-in show" data-category="JavaScript Algorithm" data-project="1">
+                <h3>Logic Evaluator</h3>
+                <p>Tool for evaluating logic expressions.</p>
+                <button class="view-project-btn" data-project="1">View Details</button>
+            </div>
+            <div class="card fade-in show" data-category="HTML CSS JavaScript" data-project="2">
+                <h3>Portfolio Website</h3>
+                <p>Showcasing projects and certifications.</p>
+                <button class="view-project-btn" data-project="2">View Details</button>
+            </div>
+            <div class="card fade-in show" data-category="JavaScript Backend Database" data-project="3">
+                <h3>Task Management System</h3>
+                <p>Full-stack task management solution.</p>
+                <button class="view-project-btn" data-project="3">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section certificates-section">
+        <h2 class="section-title">Certifications & Achievements</h2>
+        <div class="cert-grid">
+            <div class="cert-card fade-in" data-cert="0">
+                <div class="cert-icon">📜</div>
+                <h3>IT Specialist: JavaScript</h3>
+                <p class="cert-issuer">Issued by Certiport</p>
+                <p class="cert-date">Cert ID: 33794035403</p>
+                <button class="view-cert-btn" data-cert="0">View Certificate</button>
+            </div>
+
+            <div class="cert-card fade-in" data-cert="1">
+                <div class="cert-icon">☕</div>
+                <h3>IT Specialist: Java</h3>
+                <p class="cert-issuer">Issued by Certiport</p>
+                <p class="cert-date">Cert ID: 32293845380</p>
+                <button class="view-cert-btn" data-cert="1">View Certificate</button>
+            </div>
+
+            <div class="cert-card fade-in" data-cert="2">
+                <div class="cert-icon">💻</div>
+                <h3>IC3 Digital Literacy</h3>
+                <p class="cert-issuer">GS6 Level 1, 2, & 3</p>
+                <p class="cert-date">Cert ID: 767937123</p>
+                <button class="view-cert-btn" data-cert="2">View Certificate</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="section stats-section">
+        <h2 class="section-title fade-in">My Achievements</h2>
+        <div class="stats-grid">
+            <div class="stat-card fade-in">
+                <div class="stat-number"><span class="counter-num">60</span>+</div>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number"><span class="counter-num">5</span></div>
+                <p>Years of Experience</p>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number"><span class="counter-num">7</span></div>
+                <p>Certifications</p>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number"><span class="counter-num">100</span>%</div>
+                <p>Dedication</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <p class="fade-in">I'd love to hear from you! Feel free to reach out through any of these channels.</p>
+            <div class="contact-info fade-in">
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:09271505815" class="contact-link">0927-150-5815</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div> <!-- Changed to button for copy functionality -->
+                        <h4>Email</h4>
+                        <button class="contact-link copy-email" data-email="lguan24@bpsu.edu.ph">lguan24@bpsu.edu.ph</button>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Mabuco, Hermosa, Bataan</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-links fade-in">
+                <a href="https://github.com/LawrenceGuan25" target="_blank" class="contact-btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://www.facebook.com/lawrence.guan.16" target="_blank" class="contact-btn"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="https://www.instagram.com/rence_guan/" target="_blank" class="contact-btn"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lawrence C. Guan | BSIT Student | Built with <i class="fa-solid fa-heart"></i> for learning</p>
+    </footer>
+
+    <button class="scroll-top-btn">↑</button>
+
+    <!-- Project Modal Structure -->
+    <div id="projectModal" class="project-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle">Project Title</h2>
+                <p id="modalDescription">Project Description</p>
+                <div class="modal-tech">
+                    <span>Technologies Used:</span>
+                    <div class="tech-tags" id="modalTech">
+                        <!-- Tech tags will be injected here -->
+                    </div>
+                </div>
+                <div class="modal-buttons">
+                    <a id="modalGithub" href="#" target="_blank" class="modal-link"><i class="fab fa-github"></i> GitHub</a>
+                    <a id="modalLive" href="#" target="_blank" class="modal-link"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Modal Structure -->
+    <div id="certModal" class="project-modal">
+        <div class="modal-content cert-modal-view">
+            <button class="modal-close" id="certModalClose">&times;</button>
+            <div class="modal-body cert-body">
+                <div class="cert-modal-icon" id="certModalIcon">📜</div>
+                <h2 id="certModalTitle">Certificate Title</h2>
+                <div class="cert-details">
+                    <p><strong>Issuer:</strong> <span id="certModalIssuer">Issuer Name</span></p>
+                    <p id="certModalIdRow"><strong>Verification ID:</strong> <span id="certModalId">ID Number</span></p>
+                </div>
+                <div class="modal-buttons">
+                    <a id="certModalLink" href="#" target="_blank" class="modal-link"><i class="fa-solid fa-file-pdf"></i> View Official Document</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
